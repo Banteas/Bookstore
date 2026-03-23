@@ -35,7 +35,7 @@ function addComment(index) {
 }
 
 function render() {
-  const container = document.getElementById("tet");
+  const container = document.getElementById("test");
   container.innerHTML = ""; // CRITICAL: Clear the container first
 
   for (let i = 0; i < books.length; i++) {
